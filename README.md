@@ -6,7 +6,7 @@ Use the password provided by the application owner. Keep it out of commits, issu
 
 Open the published page in a current version of Chrome or Edge. You can also download the raw `index.html` file and open the downloaded copy in your browser. The static release includes its own PDF reader and runs locally without a database.
 
-1. Unlock the app and choose **Maldivian**.
+1. Unlock the app, choose **Daily schedule generator**, then select **Maldivian**.
 2. Upload the complete, text-based iFlight Daily OPS Schedule in local time. Choose one operating day per PDF. Scans, encrypted PDFs, files over 15 MB and reports over 40 pages are unsupported.
 3. Select **Convert**. Check the date, movement counts, unpaired movements and any notices. Expand **Review Excel rows** to check individual flights.
 4. Select **Download Excel (.xls)**. Verify your first export in a test environment before operational use. Keep the workbook in its original Excel 97–2003 format.
@@ -15,7 +15,7 @@ Open **Base data** for qualifiers and terminals. Use **Maldivian → Settings** 
 
 If conversion fails, review the listed cause. Check the PDF layout, flight times, missing pages and rule settings. The download stays disabled until conversion succeeds. Exclude sensitive information from any support screenshot.
 
-Manta Air and Villa Air are marked **Coming soon**.
+The seasonal schedule generator, Manta Air and Villa Air are marked **Coming soon**.
 
 ## GitHub Pages
 
